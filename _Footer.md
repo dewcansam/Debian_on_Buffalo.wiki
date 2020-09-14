@@ -1,1 +1,1 @@
-Forked from [1000001101000](https://github.com/1000001101000/Debian_on_Buffalo/wiki).
+Forked from [1000001101000 Wiki](https://github.com/1000001101000/Debian_on_Buffalo/wiki).
