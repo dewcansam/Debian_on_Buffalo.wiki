@@ -1,6 +1,6 @@
 ## Welcome to the Debian_on_Buffalo wiki from dewcansam! ##
 
-## How2 get 2x 4TB drives on a LS-WTGL-V3 ##
+## How2 get 8TB (2x 4TB drives) on a LS-WTGL-V3 ##
 
 #### in both raid0 (combined) and raid1 (mirror) ####
 
