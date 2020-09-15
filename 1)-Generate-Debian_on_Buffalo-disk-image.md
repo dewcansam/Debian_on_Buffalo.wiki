@@ -28,7 +28,7 @@ use_raid="Y"
 ```
 4. Generate disk image
 ```
-sudo . ./generate_disk_image.sh
+$ sudo . ./generate_disk_image.sh
 ```
 5. Write disk image to hard drive that will be used as drive 1 in the NAS.
 ```
